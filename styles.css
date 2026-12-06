@@ -869,3 +869,6 @@ html[dir=rtl] .title-underline { background: linear-gradient(270deg, var(--accen
 @media (max-width: 760px) { .topnav-links { gap: 8px 16px; flex-wrap: wrap; min-width: 0; } .topnav-links a { min-width: 0; overflow-wrap: anywhere; } }
 
 html[data-script=arabic] .steam-feature h1, html[data-script=hebrew] .steam-feature h1, html[data-script=indic] .steam-feature h1, html[data-script=thai] .steam-feature h1 { line-height: 1.4; }
+
+/* Keep both platform downloads reachable on narrow cards and RTL layouts. */
+.app-store-buttons { display: grid; gap: 10px; min-width: 0; }

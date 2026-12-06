@@ -89,11 +89,11 @@
       title.dir = 'auto';
       card.querySelector('.app-summary').textContent = copy.description;
       card.querySelector('.app-highlight').textContent = copy.highlight;
-      card.querySelector('.app-open-hint').textContent = t('detailsHint');
+      card.querySelector('.app-open-hint').textContent = app.googlePlay ? 'iOS · Android' : t('detailsHint');
       card.querySelector('.status-pill').dataset.status = app.status;
       card.querySelector('.status-text').textContent = t(`statuses.${app.status}`);
       const meta = card.querySelector('.app-meta');
-      for (const value of ['iOS', app.version]) {
+      for (const value of (app.googlePlay ? [`iOS ${app.version}`, `Android ${app.googlePlay.version}`] : ['iOS', app.version])) {
         const span = document.createElement('bdi');
         span.dir = 'ltr';
         span.textContent = value;
@@ -111,6 +111,16 @@
         button.textContent = t('comingSoon');
         button.classList.add('is-disabled');
         button.setAttribute('aria-disabled', 'true');
+      }
+      if (app.googlePlay) {
+        const androidButton = document.createElement('a');
+        androidButton.className = 'app-button google-play-button';
+        androidButton.href = app.googlePlay.url;
+        androidButton.target = '_blank';
+        androidButton.rel = 'noreferrer';
+        androidButton.textContent = 'Google Play';
+        androidButton.setAttribute('aria-label', `Google Play: ${copy.title}`);
+        card.querySelector('.app-store-buttons').append(androidButton);
       }
       cards.append(card);
     }

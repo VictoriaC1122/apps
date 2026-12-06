@@ -32,6 +32,14 @@ if (languages.length !== 50 || new Set(languages.map(l => l.code)).size !== 50) 
 if (new Set(appIds).size !== appIds.length || !sameKeys(source.apps, appIds)) throw new Error('Catalog IDs and message IDs must match');
 for (const app of catalog) {
   if (!/^\d+$/.test(app.id) || !['released', 'pending'].includes(app.status)) throw new Error(`Invalid catalog entry: ${app.id}`);
+  if (app.googlePlay) {
+    const link = new URL(app.googlePlay.url);
+    if (app.status !== 'released' || link.protocol !== 'https:' || link.hostname !== 'play.google.com'
+      || link.pathname !== '/store/apps/details' || link.searchParams.get('id') !== app.googlePlay.packageName
+      || !/^com\.[a-z0-9.]+$/.test(app.googlePlay.packageName) || !app.googlePlay.version) {
+      throw new Error(`Invalid published Google Play link: ${app.id}`);
+    }
+  }
   await readFile(resolve(root, app.icon));
   for (const link of Object.values(app.url)) {
     const url = new URL(link);
