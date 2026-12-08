@@ -102,6 +102,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6761694656?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6761694656?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.prdiary",
+      "packageName": "com.firesparkle.prdiary",
+      "version": "2.1.3"
     }
   },
   {
@@ -142,6 +147,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6811446129?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6811446129?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.perfectpig",
+      "packageName": "com.firesparkle.perfectpig",
+      "version": "1.7.1"
     }
   },
   {
@@ -152,6 +162,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6820863958?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6820863958?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.coffeechat",
+      "packageName": "com.firesparkle.coffeechat",
+      "version": "1.2.4"
     }
   },
   {
@@ -172,6 +187,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6823824323?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6823824323?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.milebutler",
+      "packageName": "com.firesparkle.milebutler",
+      "version": "1.0.6"
     }
   },
   {
@@ -182,6 +202,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6824004640?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6824004640?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.futuremajor",
+      "packageName": "com.firesparkle.futuremajor",
+      "version": "1.2.1"
     }
   },
   {
@@ -202,6 +227,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6830943408?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6830943408?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.finatlas",
+      "packageName": "com.firesparkle.finatlas",
+      "version": "1.2.3"
     }
   },
   {
