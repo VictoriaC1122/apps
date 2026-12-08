@@ -7,6 +7,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6756014104?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6756014104?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.compoundcalculator",
+      "packageName": "com.firesparkle.compoundcalculator",
+      "version": "2.6.4"
     }
   },
   {
@@ -42,6 +47,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6761411130?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6761411130?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.cryptoguide",
+      "packageName": "com.firesparkle.cryptoguide",
+      "version": "2.0.2"
     }
   },
   {
@@ -52,6 +62,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6761441866?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6761441866?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.vitamins",
+      "packageName": "com.firesparkle.vitamins",
+      "version": "1.7.4"
     }
   },
   {
@@ -72,6 +87,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6754973616?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6754973616?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.timemanager",
+      "packageName": "com.firesparkle.timemanager",
+      "version": "2.1.2"
     }
   },
   {
@@ -92,6 +112,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6818286088?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6818286088?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.roomdesign",
+      "packageName": "com.firesparkle.roomdesign",
+      "version": "1.3.1"
     }
   },
   {
