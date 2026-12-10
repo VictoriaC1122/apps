@@ -36,7 +36,9 @@
     "steamBuy": "Kúpiť na platforme Steam",
     "steamWishlist": "Pridať do zoznamu želaní",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Romantická hra z prostredia baru. Voľby v rozhovore vedú k rôznym vetvám príbehu, ku ktorým sa môžete vrátiť cez uložené hry."
+    "steamDescription": "Romantická hra z prostredia baru. Voľby v rozhovore vedú k rôznym vetvám príbehu, ku ktorým sa môžete vrátiť cez uložené hry.",
+    "steamQuote1": "“Stále si myslíme, že nám chýba láska, ale málokedy sa pýtame, či nám v skutočnosti nechýba schopnosť milovať.",
+    "steamQuote2": "Osamelosť skrývame za túžbou, bolesť za humorom a útek ospravedlňujeme slobodou.”"
   },
   "apps": {
     "6756014104": {

@@ -36,7 +36,9 @@
     "steamBuy": "Køb på Steam",
     "steamWishlist": "Tilføj til ønskelisten",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Et romantisk spil i en bar. Dialogvalg åbner forskellige grene af historien, som du kan vende tilbage til med gemte spil."
+    "steamDescription": "Et romantisk spil i en bar. Dialogvalg åbner forskellige grene af historien, som du kan vende tilbage til med gemte spil.",
+    "steamQuote1": "“Vi tror altid, at det er kærlighed, vi mangler, men spørger sjældent os selv, om det, vi virkelig mangler, er evnen til at elske.",
+    "steamQuote2": "Vi skjuler ensomhed bag begær, smerte bag humor og retfærdiggør vores flugt i frihedens navn.”"
   },
   "apps": {
     "6756014104": {

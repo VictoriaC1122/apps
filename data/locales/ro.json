@@ -36,7 +36,9 @@
     "steamBuy": "Cumpără pe Steam",
     "steamWishlist": "Adaugă în lista de dorințe",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Un joc romantic într-un bar. Alegerile de dialog deschid ramuri diferite ale poveștii, pe care le poți revizita prin salvări."
+    "steamDescription": "Un joc romantic într-un bar. Alegerile de dialog deschid ramuri diferite ale poveștii, pe care le poți revizita prin salvări.",
+    "steamQuote1": "“Credem mereu că ne lipsește iubirea, dar rareori ne întrebăm dacă ceea ce ne lipsește cu adevărat nu este capacitatea de a iubi.",
+    "steamQuote2": "Ne ascundem singurătatea în spatele dorinței, durerea în spatele umorului și ne justificăm fuga în numele libertății.”"
   },
   "apps": {
     "6756014104": {

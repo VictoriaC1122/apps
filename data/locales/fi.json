@@ -36,7 +36,9 @@
     "steamBuy": "Osta Steam-palvelusta",
     "steamWishlist": "Lisää toivelistalle",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Baarissa tapahtuva romanttinen peli. Keskusteluvalinnat avaavat tarinan eri haaroja, joihin voi palata tallennusten avulla."
+    "steamDescription": "Baarissa tapahtuva romanttinen peli. Keskusteluvalinnat avaavat tarinan eri haaroja, joihin voi palata tallennusten avulla.",
+    "steamQuote1": "“Ajattelemme aina, että meiltä puuttuu rakkautta, mutta harvoin kysymme itseltämme, puuttuuko meiltä todellisuudessa kyky rakastaa.",
+    "steamQuote2": "Piilotamme yksinäisyyden halun ja kivun huumorin taakse sekä oikeutamme pakenemisemme vapauden nimissä.”"
   },
   "apps": {
     "6756014104": {

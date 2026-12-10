@@ -872,3 +872,8 @@ html[data-script=arabic] .steam-feature h1, html[data-script=hebrew] .steam-feat
 
 /* Keep both platform downloads reachable on narrow cards and RTL layouts. */
 .app-store-buttons { display: grid; gap: 10px; min-width: 0; }
+
+/* Localized story introduction, after the purchase controls. */
+.steam-promo-quote { margin: 20px 0; padding: 0; padding-inline-start: 18px; border-inline-start: 2px solid #a18a70; color: #e3d7c9; font-size: 16px; line-height: 1.9; text-align: start; overflow-wrap: anywhere; }
+.steam-promo-quote p { margin: 0; }
+.steam-promo-quote p + p { margin-top: .85em; }

@@ -36,7 +36,9 @@
     "steamBuy": "Vásárlás a Steam áruházban",
     "steamWishlist": "Hozzáadás a kívánságlistához",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Egy bárban játszódó romantikus játék. A párbeszédválasztások eltérő történetágakhoz vezetnek, amelyekhez mentésekkel térhetsz vissza."
+    "steamDescription": "Egy bárban játszódó romantikus játék. A párbeszédválasztások eltérő történetágakhoz vezetnek, amelyekhez mentésekkel térhetsz vissza.",
+    "steamQuote1": "“Mindig azt hisszük, hogy a szeretet hiányzik az életünkből, de ritkán kérdezzük meg magunktól, hogy valójában nem a szeretet képessége hiányzik-e belőlünk.",
+    "steamQuote2": "Magányunkat vággyal, fájdalmunkat humorral leplezzük, menekülésünket pedig a szabadság nevében igazoljuk.”"
   },
   "apps": {
     "6756014104": {

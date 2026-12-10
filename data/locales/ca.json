@@ -36,7 +36,9 @@
     "steamBuy": "Compra a Steam",
     "steamWishlist": "Afegeix a la llista de desitjos",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Un joc romàntic ambientat en un bar. Les opcions de diàleg porten a diferents branques de la història, que pots reprendre amb les partides desades."
+    "steamDescription": "Un joc romàntic ambientat en un bar. Les opcions de diàleg porten a diferents branques de la història, que pots reprendre amb les partides desades.",
+    "steamQuote1": "“Sempre pensem que ens falta amor, però poques vegades ens preguntem si el que realment ens falta és la capacitat d’estimar.",
+    "steamQuote2": "Amaguem la solitud darrere del desig, el dolor darrere de l’humor i justifiquem la fugida en nom de la llibertat.”"
   },
   "apps": {
     "6756014104": {

@@ -36,7 +36,9 @@
     "steamBuy": "Osta platvormilt Steam",
     "steamWishlist": "Lisa soovinimekirja",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Romantiline mäng baaris. Dialoogivalikud viivad eri loo harudeni, kuhu saad salvestatud mängude abil tagasi pöörduda."
+    "steamDescription": "Romantiline mäng baaris. Dialoogivalikud viivad eri loo harudeni, kuhu saad salvestatud mängude abil tagasi pöörduda.",
+    "steamQuote1": "“Arvame alati, et meil on puudu armastusest, kuid küsime endalt harva, kas tegelikult on meil puudu võimest armastada.",
+    "steamQuote2": "Peidame üksindust iha ja valu huumori taha ning õigustame põgenemist vabaduse nimel.”"
   },
   "apps": {
     "6756014104": {

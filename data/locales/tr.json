@@ -36,7 +36,9 @@
     "steamBuy": "Steam’den satın alın",
     "steamWishlist": "İstek listesine ekle",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Bir barda geçen romantik oyun. Diyalog seçimleri hikâyeyi farklı dallara ayırır; kayıtlı oyunlarla bu dalları yeniden ziyaret edebilirsiniz."
+    "steamDescription": "Bir barda geçen romantik oyun. Diyalog seçimleri hikâyeyi farklı dallara ayırır; kayıtlı oyunlarla bu dalları yeniden ziyaret edebilirsiniz.",
+    "steamQuote1": "“Hep eksik olanın aşk olduğunu düşünürüz; oysa asıl eksiğimizin sevme yetisi olup olmadığını pek sorgulamayız.",
+    "steamQuote2": "Yalnızlığımızı arzuyla, acımızı mizahla örter, kaçışımızı özgürlük adına haklı çıkarırız.”"
   },
   "apps": {
     "6756014104": {

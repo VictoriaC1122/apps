@@ -36,7 +36,9 @@
     "steamBuy": "Iegādāties platformā Steam",
     "steamWishlist": "Pievienot vēlmju sarakstam",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Romantiska spēle bārā. Dialoga izvēles ved uz dažādiem sižeta atzariem, kurus varat apmeklēt atkārtoti, izmantojot saglabātās spēles."
+    "steamDescription": "Romantiska spēle bārā. Dialoga izvēles ved uz dažādiem sižeta atzariem, kurus varat apmeklēt atkārtoti, izmantojot saglabātās spēles.",
+    "steamQuote1": "“Mēs vienmēr domājam, ka mums trūkst mīlestības, bet reti sev jautājam, vai patiesībā mums netrūkst spējas mīlēt.",
+    "steamQuote2": "Vientulību slēpjam aiz iekāres, sāpes — aiz humora, bet bēgšanu attaisnojam brīvības vārdā.”"
   },
   "apps": {
     "6756014104": {

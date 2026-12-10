@@ -36,7 +36,9 @@
     "steamBuy": "Comprar en Steam",
     "steamWishlist": "Añadir a la lista de deseados",
     "steamTitle": "Larry's Mixology Lab",
-    "steamDescription": "Un juego romántico ambientado en un bar. Las elecciones de diálogo abren distintas ramas de la historia, que puedes retomar con partidas guardadas."
+    "steamDescription": "Un juego romántico ambientado en un bar. Las elecciones de diálogo abren distintas ramas de la historia, que puedes retomar con partidas guardadas.",
+    "steamQuote1": "«Siempre creemos que nos falta amor, pero rara vez nos preguntamos si lo que realmente nos falta es la capacidad de amar.",
+    "steamQuote2": "Ocultamos la soledad tras el deseo y el dolor tras el humor, y justificamos nuestra huida en nombre de la libertad.»"
   },
   "apps": {
     "6756014104": {
