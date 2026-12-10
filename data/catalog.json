@@ -242,6 +242,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6830889178?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6830889178?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.luxuryguide",
+      "packageName": "com.firesparkle.luxuryguide",
+      "version": "1.1.5"
     }
   },
   {
