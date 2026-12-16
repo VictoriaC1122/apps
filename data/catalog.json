@@ -182,6 +182,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6822188590?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6822188590?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.semiverse",
+      "packageName": "com.firesparkle.semiverse",
+      "version": "1.2.2"
     }
   },
   {
@@ -222,6 +227,11 @@
     "url": {
       "zh": "https://apps.apple.com/tw/app/id6818310524?l=zh-Hant-TW",
       "en": "https://apps.apple.com/us/app/id6818310524?l=en-US"
+    },
+    "googlePlay": {
+      "url": "https://play.google.com/store/apps/details?id=com.firesparkle.paperreader",
+      "packageName": "com.firesparkle.paperreader",
+      "version": "1.1.2"
     }
   },
   {
