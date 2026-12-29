@@ -19,7 +19,7 @@ assert.deepEqual(config.locales.map(({ file, ...locale }) => locale), locales);
 const study = catalog.find(app => app.id === '6852306712');
 assert.equal(study.status, 'released');
 assert.equal(study.version, '1.0');
-assert.equal(study.website, 'https://firesparkle.com/app/strategic-management/');
+assert.equal(Object.hasOwn(study, 'website'), false, 'Strategic Management should link only to the App Store');
 assert.deepEqual(study.url, {
   zh: 'https://apps.apple.com/tw/app/%E7%AD%96%E7%95%A5%E7%AE%A1%E7%90%86/id6852306712?uo=4',
   en: 'https://apps.apple.com/us/app/%E7%AD%96%E7%95%A5%E7%AE%A1%E7%90%86-strategic-management/id6852306712?uo=4',
