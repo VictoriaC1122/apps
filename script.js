@@ -78,7 +78,9 @@
     for (const app of config.apps) {
       const copy = messages.apps[app.id];
       const card = template.content.cloneNode(true);
-      card.querySelector('.app-card').dataset.appId = app.id;
+      const article = card.querySelector('.app-card');
+      article.dataset.appId = app.id;
+      article.id = `app-${app.id}`;
       const icon = card.querySelector('.app-icon');
       icon.src = app.icon;
       icon.alt = copy.title;
@@ -121,6 +123,17 @@
         androidButton.textContent = 'Google Play';
         androidButton.setAttribute('aria-label', `Google Play: ${copy.title}`);
         card.querySelector('.app-store-buttons').append(androidButton);
+      }
+      if (app.website) {
+        const site = document.createElement('a');
+        site.className = 'app-button';
+        site.href = app.website;
+        site.target = '_blank';
+        site.rel = 'noreferrer';
+        site.dir = 'ltr';
+        site.textContent = 'FireSparkle.Studio';
+        site.setAttribute('aria-label', `FireSparkle.Studio · ${copy.title}`);
+        card.querySelector('.app-store-buttons').append(site);
       }
       cards.append(card);
     }
@@ -273,5 +286,11 @@
   try { stored = resolveLocale(localStorage.getItem(storageKey)); } catch { /* Use URL or browser language instead. */ }
   const detected = (navigator.languages || [navigator.language]).map(resolveLocale).find(code => supported.has(code));
   const initial = param || stored || detected || 'en';
-  changeLanguage(initial, { updateURL: !!param });
+  changeLanguage(initial, { updateURL: !!param }).then(() => {
+    // Language loading replaces the cards after the browser resolves the fragment.
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.classList.contains('app-card')) {
+      target.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'instant' });
+    }
+  });
 })();

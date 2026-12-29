@@ -32,6 +32,9 @@ if (languages.length !== 50 || new Set(languages.map(l => l.code)).size !== 50) 
 if (new Set(appIds).size !== appIds.length || !sameKeys(source.apps, appIds)) throw new Error('Catalog IDs and message IDs must match');
 for (const app of catalog) {
   if (!/^\d+$/.test(app.id) || !['released', 'pending'].includes(app.status)) throw new Error(`Invalid catalog entry: ${app.id}`);
+  if (app.website && !/^https:\/\/firesparkle\.com\/app\/[a-z0-9-]+\/$/.test(app.website)) {
+    throw new Error(`Invalid app website: ${app.id}`);
+  }
   if (app.googlePlay) {
     const link = new URL(app.googlePlay.url);
     if (app.status !== 'released' || link.protocol !== 'https:' || link.hostname !== 'play.google.com'

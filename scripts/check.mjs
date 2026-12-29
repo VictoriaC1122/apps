@@ -16,6 +16,18 @@ assert.equal(config.complete, true, 'Preview builds must never be published');
 assert.equal(config.locales.length, 50);
 assert.deepEqual(config.apps, catalog);
 assert.deepEqual(config.locales.map(({ file, ...locale }) => locale), locales);
+const study = catalog.find(app => app.id === '6852306712');
+assert.equal(study.status, 'released');
+assert.equal(study.version, '1.0');
+assert.equal(study.website, 'https://firesparkle.com/app/strategic-management/');
+assert.deepEqual(study.url, {
+  zh: 'https://apps.apple.com/tw/app/%E7%AD%96%E7%95%A5%E7%AE%A1%E7%90%86/id6852306712?uo=4',
+  en: 'https://apps.apple.com/us/app/%E7%AD%96%E7%95%A5%E7%AE%A1%E7%90%86-strategic-management/id6852306712?uo=4',
+});
+const studyIcon = await readFile(resolve(root, study.icon));
+assert.equal(createHash('sha256').update(studyIcon).digest('hex'),
+  '96a8ee214b8f05adffc11af48b815e219daeccaef9ec4cea467d117ccc22e3ca',
+  'Strategic Management must use the verified 512px App Store icon');
 const keySet = Object.keys(config.defaultMessages.ui).sort();
 const appSet = catalog.map(app => app.id).sort();
 for (const locale of config.locales) {
@@ -25,6 +37,10 @@ for (const locale of config.locales) {
   assert.equal(payload.locale, locale.code);
   assert.deepEqual(Object.keys(payload.ui).sort(), keySet);
   assert.deepEqual(Object.keys(payload.apps).sort(), appSet);
+  const copy = payload.apps[study.id];
+  assert.equal(copy.title, locale.code.startsWith('zh') ? '策略管理' : 'Strategic Management');
+  for (const count of ['96', '63']) assert(copy.description.includes(count), `${locale.code}: check study material counts`);
+  if (locale.code === 'zh-Hant') assert.deepEqual(payload, config.defaultMessages);
   for (const app of Object.values(payload.apps)) {
     assert.deepEqual(Object.keys(app).sort(), ['description', 'highlight', 'title']);
     assert(Object.values(app).every(text => typeof text === 'string' && text.trim() && !/[<>]/.test(text)));

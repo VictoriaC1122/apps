@@ -4,7 +4,7 @@ App showcase site for Victoria Cheng, available in the same 50 website languages
 
 ## Editing and validation
 
-- `data/catalog.json`: the 19 app IDs, order, versions, icons and confirmed store links.
+- `data/catalog.json`: the 20 app IDs, order, versions, icons and confirmed store links.
 - `data/messages.json`: Traditional Chinese and English interface text, app names, descriptions and highlights.
 - `data/languages.json`: the same 50 locale codes, native names and writing directions as FireSparkle.Studio.
 - `data/locales/<code>.json`: complete translations for the other 48 languages. Product names retain their English portfolio names, except Simplified Chinese uses the Chinese names. Larry’s title follows the eight shipped game languages; all other website languages use the official English title, `Larry's Mixology Lab`.
@@ -20,13 +20,17 @@ Run `npm run build` and `npm test`, then preview with `npm run preview` at `http
 
 The language chooser searches by native, English or Chinese name and supports the keyboard. Language priority is `?lang=`, a saved `victoria_apps_language` preference, browser language, then English. Existing `zh` preferences continue to mean Traditional Chinese. Language selection updates the URL so it can be shared and is saved locally when storage is available. No translation service is called; only the selected language file is fetched from this site.
 
-Each language contains 37 interface messages and all 19 app titles, descriptions and highlights (94 fields total). Arabic, Persian, Hebrew and Urdu use RTL layout, including carousel controls. A failed or incomplete language download leaves the current content visible and offers retry; an older response cannot overwrite a later selection. Traditional Chinese is bundled as an immediate fallback. Website language availability is separate from each app’s supported languages. Chinese links use the existing Taiwan storefront; other languages use the confirmed US links.
+Each language contains 39 interface messages and 20 app titles, descriptions and highlights (99 fields total). Arabic, Persian, Hebrew and Urdu use RTL layout, including carousel controls. A failed or incomplete language download leaves the current content visible and offers retry; an older response cannot overwrite a later selection. Traditional Chinese is bundled as an immediate fallback. Website language availability is separate from each app’s supported languages. Chinese links use the existing Taiwan storefront; other languages use the confirmed US links.
 
 ## Verification
 
 `npm test` verifies 50 complete language files, app IDs, content hashes, template text keys and local links. Browser checks cover the language dialog, search and keyboard selection, URL and saved preference, mobile layout, RTL carousel navigation, delayed responses and failed downloads with retry.
 
 ## Notes
+
+- [Strategic Management](https://victoriac1122.github.io/apps/?lang=zh-Hant#app-6852306712) 1.0 follows the original 19 cards. The app has a Traditional Chinese interface and bilingual Chinese and English practice questions. It links to the [official site](https://firesparkle.com/app/strategic-management/) and uses full Taiwan and US store URLs. The [512px icon](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/c2/8b/efc28b5e-cb57-daae-f493-87a19171d4e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg) is the original Taiwan App Store artwork.
+
+### Earlier catalog snapshots
 
 - The latest 2026-11-20 hero and Open Graph image use the original 920×430 Steam header artwork, matching the official store’s three characters and game logos. All eight game-language entries share this official key art and retain their existing localized titles.
 
@@ -47,7 +51,7 @@ Each language contains 37 interface messages and all 19 app titles, descriptions
 - All nineteen featured apps are published and have confirmed App Store links, with Taiwan links for Chinese and US links for other website languages.
 - Versions and store titles were checked on 2026-11-18 using Apple's Lookup API for developer `1851202446` (Yung Wen Cheng), in both Taiwan and the US.
 - The 2026-11-13 evening Lookup catalogs listed the same eighteen apps. That refresh added `Luxury Guide` / `名牌指南` (6830889178) at 1.0, including its official icon and bilingual description. Its App Store categories are Education and Lifestyle.
-- All nineteen current versions match both storefronts. The earlier 2026-11-13 refresh added `FinAtlas: Finance & Careers` / `FinAtlas 金融產業與職涯` (6830943408); the subsequent evening refresh added Luxury Guide without changes to the previous seventeen apps.
+- All nineteen versions at the time matched both storefronts. The earlier 2026-11-13 refresh added `FinAtlas: Finance & Careers` / `FinAtlas 金融產業與職涯` (6830943408); the subsequent evening refresh added Luxury Guide without changes to the previous seventeen apps.
 - `圖解半導體` now uses its official US App Store title, `SemiVerse: Chips Illustrated`, in English. Larry’s title follows the shipped game terminology described above; `Easy Lucky Draw` remains a translated portfolio title because its US listing uses a Chinese name.
 - Descriptions reflect Coffee Chat's 20 interface languages, Future Major Guide's 25 interface languages, AI Time Management's on-device rules and templates, and Perfect Pig's option to continue companionship after seven days of growth.
 - Sources: [Taiwan catalog](https://itunes.apple.com/lookup?id=1851202446&entity=software&country=tw&limit=200), [US catalog](https://itunes.apple.com/lookup?id=1851202446&entity=software&country=us&limit=200), [developer page](https://apps.apple.com/tw/developer/yung-wen-cheng/id1851202446).
